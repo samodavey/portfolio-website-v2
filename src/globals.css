@@ -1,0 +1,51 @@
+:root {
+  --ivory: #fbf8f1;
+  --paper: #ffffff;
+  --navy: #12263f;
+  --slate: #3f4f66;
+  --gold: #c9a24b;
+  --copper: #b87333;
+  --copper-deep: #8a4f1e; /* text-safe copper on ivory/white */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--navy);
+  font-family: var(--font-body), system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--navy);
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: var(--copper-deep);
+}
+
+:focus-visible {
+  outline: 3px solid var(--copper);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}

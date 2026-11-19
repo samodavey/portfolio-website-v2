@@ -1,17 +1,75 @@
 export type Project = {
-  rank: "A" | "K" | "Q";
+  rank: string; // card corner mark: "A", "K", "Q", "J", "10"...
   title: string;
+  company: string;
+  year: string;
   summary: string;
-  href: string;
-  tilt: number; // degrees, used for the fanned-hand look on desktop
+  tags: string[];
+  image?: string; // e.g. "/projects/project-one.png" (file in /public/projects)
+  imageAlt?: string;
+  liveUrl?: string;
+  codeUrl?: string;
 };
 
 const lorem =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.";
+  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.";
 
-// Replace with your real projects.
+// Replace with your real projects from daveythedeveloper.com
 export const projects: Project[] = [
-  { rank: "A", title: "Project One", summary: lorem, href: "#", tilt: -4 },
-  { rank: "K", title: "Project Two", summary: lorem, href: "#", tilt: 0 },
-  { rank: "Q", title: "Project Three", summary: lorem, href: "#", tilt: 4 },
+  {
+    rank: "A",
+    title: "Wildfire Tracker",
+    company: "Company",
+    year: "2025",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+    codeUrl: "#",
+  },
+  {
+    rank: "K",
+    title: "Pokemon Pokedex",
+    company: "Company",
+    year: "2024",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+    codeUrl: "#",
+  },
+  {
+    rank: "Q",
+    title: "ECommerce Microsite",
+    company: "Company",
+    year: "2023",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+  },
+  {
+    rank: "Q",
+    title: "SPARK Media",
+    company: "Company",
+    year: "2023",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+  },
+  {
+    rank: "Q",
+    title: "Where Next? SparkAR Filter",
+    company: "Company",
+    year: "2023",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+  },
+  {
+    rank: "Q",
+    title: "Weather Application",
+    company: "Company",
+    year: "2023",
+    summary: lorem,
+    tags: ["React", "TypeScript", "Accessibility"],
+    liveUrl: "#",
+  },
 ];

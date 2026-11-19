@@ -1,7 +1,11 @@
 import CompassStar from "./components/compassstar";
 import ProjectCard from "./Projectcard";
+import Contact from "./Contact";
 import { projects } from "./data/projects";
 import styles from "./App.module.css";
+
+import profile from "./assets/profile.png";
+import CV from "./assets/CV.pdf"
 
 export default function App() {
   return (
@@ -14,7 +18,7 @@ export default function App() {
         <nav aria-label="Main">
           <ul className={styles.nav}>
             <li><a href="#work">Work</a></li>
-            <li><a href="/sam-davey-cv.pdf">CV</a></li>
+            <li><a target="_blank" href={CV}>CV</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -28,15 +32,14 @@ export default function App() {
               Don&rsquo;t wait for the wind to change.
             </h1>
             <p className={styles.intro}>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor. Ut enim ad minim veniam, quis nostrud
-              exercitation.
+              I am a dedicated, optimistic and ambitious individual who is pursuing his
+              goal of becoming a well known developer recognised by a vast community.
             </p>
             <div className={styles.actions}>
               <a className={styles.primary} href="#work">
                 See my work
               </a>
-              <a className={styles.secondary} href="/sam-davey-cv.pdf" download>
+              <a className={styles.secondary} href={CV} download>
                 Download CV
               </a>
             </div>
@@ -44,9 +47,7 @@ export default function App() {
 
           <div className={styles.frame}>
             <div className={styles.frameInner}>
-              {/* Swap for next/image, e.g.
-                  <Image src="/sam.jpg" alt="Sam Davey" fill sizes="420px" priority /> */}
-              <span>Your photo here</span>
+              <img className={styles.photo} src={profile} alt="Sam Davey" />
             </div>
           </div>
         </section>
@@ -63,8 +64,10 @@ export default function App() {
         </section>
       </main>
 
-      <footer id="contact" className={styles.footer}>
-        <p>Lorem ipsum dolor sit amet. <a href="mailto:you@example.com">you@example.com</a></p>
+      <Contact />
+
+      <footer className={styles.footer}>
+        <p>&copy; {new Date().getFullYear()} Sam Davey</p>
       </footer>
     </div>
   );

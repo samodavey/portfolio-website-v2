@@ -1,0 +1,105 @@
+.section {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-bottom: 24px;
+  scroll-margin-top: 24px;
+}
+
+.card {
+  padding: 8px;
+  background: var(--paper);
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 14px 28px rgb(18 38 63 / 0.16);
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 28px;
+  border: 1px solid var(--copper);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.corner {
+  position: absolute;
+}
+
+.topLeft {
+  top: 14px;
+  left: 16px;
+}
+
+.bottomRight {
+  right: 16px;
+  bottom: 14px;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: clamp(36px, 5vw, 48px);
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--slate);
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 28px;
+  background: var(--copper-deep);
+  border: 2px solid var(--copper-deep);
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.primary:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px 32px;
+  width: 100%;
+  margin: 16px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--gold);
+  text-align: left;
+}
+
+.details dt {
+  color: var(--copper-deep);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.details dd {
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

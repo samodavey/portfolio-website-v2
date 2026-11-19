@@ -1,34 +1,35 @@
 .card {
-  display: block;
-  flex: 1 1 220px;
-  max-width: 270px;
-  aspect-ratio: 5 / 7;
+  flex: 1 1 280px;
+  max-width: 340px;
   padding: 8px;
   background: var(--paper);
   border: 2px solid var(--gold);
   border-radius: 16px;
-  box-shadow: 0 14px 28px rgb(18 38 63 / 0.18);
-  color: var(--navy);
-  text-decoration: none;
-  transform: rotate(var(--tilt, 0deg));
+  box-shadow: 0 14px 28px rgb(18 38 63 / 0.16);
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
 .card:hover,
-.card:focus-visible {
-  transform: rotate(0deg) translateY(-8px);
-  box-shadow: 0 22px 36px rgb(18 38 63 / 0.24);
-  color: var(--navy);
+.card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 36px rgb(18 38 63 / 0.22);
 }
 
 .inner {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  gap: 14px;
   height: 100%;
-  padding: 12px;
+  padding: 16px;
   border: 1px solid var(--copper);
   border-radius: 10px;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .index {
@@ -36,43 +37,71 @@
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  align-self: flex-start;
   font-family: var(--font-display), serif;
+  font-size: 28px;
   font-weight: 700;
-  font-size: 26px;
   line-height: 1;
 }
 
-.flipped {
-  align-self: flex-end;
-  transform: rotate(180deg);
+.meta {
+  margin: 0;
+  color: var(--copper-deep);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: right;
 }
 
-.center {
+.shot {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 10px;
-  text-align: center;
+  justify-content: center;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  object-position: center top;
+  background: var(--paper);
+  border: 1px solid var(--copper);
+  border-radius: 8px;
+  color: var(--slate);
+  font-size: 14px;
 }
 
 .title {
   margin: 0;
   font-family: var(--font-display), serif;
-  font-size: 26px;
+  font-size: 28px;
   line-height: 1.1;
 }
 
 .summary {
   margin: 0;
   color: var(--slate);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 
-@media (max-width: 640px) {
-  .card {
-    transform: none;
-    max-width: 320px;
-  }
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 2px 12px;
+  background: #f3ebdd;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: auto; /* pins links to the bottom so cards line up */
+  font-size: 15px;
+  font-weight: 700;
 }

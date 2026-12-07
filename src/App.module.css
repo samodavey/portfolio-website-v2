@@ -141,9 +141,36 @@
 .work {
   width: 100%;
   max-width: 1200px;
-  margin: 0 auto;
+  margin: 72px auto 0; /* clear space below the hero */
   padding-bottom: 24px;
   scroll-margin-top: 24px;
+}
+
+.workHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.workTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.1;
+}
+
+.workSubtitle {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--slate);
+  font-size: 18px;
 }
 
 .hand {

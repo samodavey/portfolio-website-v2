@@ -53,9 +53,17 @@ export default function App() {
         </section>
 
         <section id="work" className={styles.work} aria-labelledby="work-heading">
-          <h2 id="work-heading" className={styles.visuallyHidden}>
-            Selected work
-          </h2>
+          <header className={styles.workHeader}>
+            <h2 id="work-heading" className={styles.workTitle}>
+              <CompassStar size={20} color="var(--copper)" />
+              Selected work
+              <CompassStar size={20} color="var(--copper)" />
+            </h2>
+            <p className={styles.workSubtitle}>
+              A hand of projects I&rsquo;ve built, and the technologies behind each one.
+            </p>
+          </header>
+
           <div className={styles.hand}>
             {projects.map((p) => (
               <ProjectCard key={p.title} project={p} />

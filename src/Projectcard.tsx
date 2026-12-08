@@ -1,13 +1,34 @@
 import type { Project } from "./data/projects";
 import CompassStar from "./components/compassstar";
-import styles from "./ProjectCard.module.css";
+import styles from "./Projectcard.module.css";
 
-export default function ProjectCard({ project }: { project: Project }) {
-  const { rank, title, company, year, summary, tags, image, imageAlt } =
-    project;
+export default function ProjectCard({
+  project,
+  onSelect,
+}: {
+  project: Project;
+  onSelect: (project: Project) => void;
+}) {
+  const { rank, title, company, year, image, imageAlt } = project;
 
   return (
-    <article className={styles.card}>
+    <article
+      className={styles.card}
+      role="button"
+      tabIndex={0}
+      aria-label={`View ${title} project details`}
+      aria-haspopup="dialog"
+      onClick={() => onSelect(project)}
+      onKeyDown={(event) => {
+        if (
+          !event.repeat &&
+          (event.key === "Enter" || event.key === " ")
+        ) {
+          event.preventDefault();
+          onSelect(project);
+        }
+      }}
+    >
       <div className={styles.inner}>
         <header className={styles.top}>
           <div className={styles.index} aria-hidden="true">
@@ -33,38 +54,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         )}
 
         <h3 className={styles.title}>{title}</h3>
-        <p className={styles.summary}>{summary}</p>
-
-        <ul className={styles.tags} aria-label="Technologies used">
-          {tags.map((tag) => (
-            <li key={tag}>{tag}</li>
-          ))}
-        </ul>
-
-        {(project.liveUrl || project.codeUrl) && (
-          <div className={styles.links}>
-            {project.liveUrl && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${title} live site (opens in a new tab)`}
-              >
-                Live site &#8599;
-              </a>
-            )}
-            {project.codeUrl && (
-              <a
-                href={project.codeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${title} source code (opens in a new tab)`}
-              >
-                Source code &#8599;
-              </a>
-            )}
-          </div>
-        )}
+        <span className={styles.viewHint}>Select project &#8599;</span>
       </div>
     </article>
   );

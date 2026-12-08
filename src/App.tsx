@@ -1,7 +1,11 @@
+import { useState } from "react";
 import CompassStar from "./components/compassstar";
 import ProjectCard from "./Projectcard";
+import ProjectModal from "./ProjectModal";
 import Contact from "./Contact";
+import { companies } from "./data/companies";
 import { projects } from "./data/projects";
+import type { Project } from "./data/projects";
 import styles from "./App.module.css";
 
 import profile from "./assets/profile.png";
@@ -10,9 +14,9 @@ import CV from "./assets/CV.pdf"
 import Lanyard from "./components/Lanyard/Lanyard";
 import { contact } from "./data/contact";
 
-const companyPlaceholders = ["Company 01", "Company 02", "Company 03", "Company 04"];
-
 export default function App() {
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+
   return (
     <div className={styles.page}>
       <header className={styles.header}>
@@ -71,10 +75,22 @@ export default function App() {
                   key={String(isDuplicate)}
                   aria-hidden={isDuplicate || undefined}
                 >
-                  {companyPlaceholders.map((company) => (
-                    <li className={styles.logoPlaceholder} key={company}>
-                      <span className={styles.logoPlaceholderLabel}>Logo placeholder</span>
-                      <span className={styles.logoPlaceholderName}>{company}</span>
+                  {companies.map((company) => (
+                    <li key={company.name}>
+                      <a
+                        className={styles.logoPlaceholder}
+                        href={company.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        tabIndex={isDuplicate ? -1 : undefined}
+                      >
+                        <img
+                          className={styles.logoImage}
+                          src={company.imageUrl}
+                          alt=""
+                        />
+                        <span className={styles.logoPlaceholderLabel}>Logo placeholder</span>
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -97,11 +113,22 @@ export default function App() {
 
           <div className={styles.hand}>
             {projects.map((p) => (
-              <ProjectCard key={p.title} project={p} />
+              <ProjectCard
+                key={p.title}
+                project={p}
+                onSelect={setSelectedProject}
+              />
             ))}
           </div>
         </section>
       </main>
+
+      {selectedProject && (
+        <ProjectModal
+          project={selectedProject}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
 
       <Contact />
 

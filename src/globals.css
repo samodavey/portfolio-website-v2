@@ -29,7 +29,7 @@ body {
 
 a {
   color: var(--navy);
-  text-underline-offset: 4px;
+  text-underline-offset: 0.25rem;
 }
 
 a:hover {
@@ -37,8 +37,8 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid var(--copper);
-  outline-offset: 3px;
+  outline: 0.1875rem solid var(--copper);
+  outline-offset: 0.1875rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

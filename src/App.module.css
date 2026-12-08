@@ -1,10 +1,10 @@
 .page {
   display: flex;
   flex-direction: column;
-  gap: 56px;
+  gap: 3.5rem;
   min-height: 100vh;
-  padding: 32px 6vw;
-  border-top: 8px solid var(--gold);
+  padding: 2rem 6vw;
+  border-top: 0.5rem solid var(--gold);
   position: relative;  /* the lanyard hangs from the top of this */
   overflow-x: clip; /* the swing can never cause sideways scrolling */
 }
@@ -14,7 +14,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 1rem;
   position: relative;
   z-index: 2;          /* header sits above the rope */
 }
@@ -22,9 +22,9 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.625rem;
   font-family: var(--font-display), serif;
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -32,7 +32,7 @@
 .nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 28px;
+  gap: 1.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -42,23 +42,23 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 56px;
+  gap: 3.5rem;
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
 }
 
 .heroText {
   display: flex;
-  flex: 1 1 380px;
+  flex: 1 1 23.75rem;
   flex-direction: column;
-  gap: 20px;
+  gap: 1.25rem;
 }
 
 .role {
   margin: 0;
   color: var(--copper-deep);
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.06em;
 }
@@ -66,7 +66,7 @@
 .headline {
   margin: 0;
   font-family: var(--font-display), serif;
-  font-size: clamp(48px, 7vw, 80px);
+  font-size: clamp(3rem, 7vw, 5rem);
   font-weight: 700;
   line-height: 1;
 }
@@ -75,23 +75,23 @@
   max-width: 52ch;
   margin: 0;
   color: var(--slate);
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 0.75rem;
 }
 
 .primary,
 .secondary {
   display: inline-flex;
   align-items: center;
-  min-height: 48px;
-  padding: 0 28px;
-  border: 2px solid var(--copper-deep);
-  border-radius: 999px;
+  min-height: 3rem;
+  padding: 0 1.75rem;
+  border: 0.125rem solid var(--copper-deep);
+  border-radius: 62.4375rem;
   font-weight: 700;
   text-decoration: none;
   transition: background-color 150ms ease, color 150ms ease;
@@ -121,15 +121,15 @@
 
 .companies {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 8rem auto 4rem auto;
   overflow: hidden;
 }
 
 .companiesTitle {
-  margin: 0 0 20px;
+  margin: 0 0 1.25rem;
   color: var(--slate);
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-align: center;
@@ -149,35 +149,46 @@
 .logoList {
   display: flex;
   flex: none;
-  gap: 20px;
+  gap: 1.25rem;
   margin: 0;
-  padding: 0 20px 0 0;
+  padding: 0 1.25rem 0 0;
   list-style: none;
 }
 
 .logoPlaceholder {
   display: flex;
-  width: 210px;
-  min-height: 76px;
+  width: 13.125rem;
+  min-height: 4.75rem;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
-  border: 1px dashed var(--gold);
-  border-radius: 12px;
+  gap: 0.125rem;
+  border: 0.0625rem dashed var(--gold);
+  border-radius: 0.75rem;
   background: var(--paper);
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.logoPlaceholder:hover {
+  border-color: var(--copper);
+}
+
+.logoImage {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 
 .logoPlaceholderLabel {
   color: var(--slate);
-  font-size: 10px;
+  font-size: 0.625rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .logoPlaceholderName {
   font-family: var(--font-display), serif;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
@@ -189,18 +200,18 @@
 
 .work {
   width: 100%;
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
-  padding-bottom: 24px;
-  scroll-margin-top: 24px;
+  padding-bottom: 1.5rem;
+  scroll-margin-top: 1.5rem;
 }
 
 .workHeader {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 48px;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
   text-align: center;
 }
 
@@ -208,10 +219,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 0.875rem;
   margin: 0;
   font-family: var(--font-display), serif;
-  font-size: clamp(36px, 5vw, 52px);
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
   line-height: 1.1;
 }
 
@@ -219,28 +230,28 @@
   max-width: 48ch;
   margin: 0;
   color: var(--slate);
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .hand {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 32px;
+  position: relative;
+  width: 100%;
+  height: 25rem;
+  perspective: 75rem;
 }
 
 .footer {
   margin-top: auto;
-  padding-top: 24px;
-  border-top: 1px solid var(--gold);
+  padding-top: 1.5rem;
+  border-top: 0.0625rem solid var(--gold);
   color: var(--slate);
   text-align: center;
 }
 
 .visuallyHidden {
   position: absolute;
-  width: 1px;
-  height: 1px;
+  width: 0.0625rem;
+  height: 0.0625rem;
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
@@ -261,12 +272,22 @@
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 40rem) {
   .frame {
-    height: 360px;
-    border-radius: 170px 170px 16px 16px;
+    height: 22.5rem;
+    border-radius: 10.625rem 10.625rem 1rem 1rem;
   }
   .frameInner {
-    border-radius: 160px 160px 8px 8px;
+    border-radius: 10rem 10rem 0.5rem 0.5rem;
+  }
+}
+
+@media (max-width: 47.5rem) {
+  .hand {
+    display: flex;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
   }
 }

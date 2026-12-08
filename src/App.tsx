@@ -7,6 +7,11 @@ import styles from "./App.module.css";
 import profile from "./assets/profile.png";
 import CV from "./assets/CV.pdf"
 
+import Lanyard from "./components/Lanyard/Lanyard";
+import { contact } from "./data/contact";
+
+const companyPlaceholders = ["Company 01", "Company 02", "Company 03", "Company 04"];
+
 export default function App() {
   return (
     <div className={styles.page}>
@@ -29,7 +34,7 @@ export default function App() {
           <div className={styles.heroText}>
             <p className={styles.role}>Frontend software engineer</p>
             <h1 className={styles.headline}>
-              Don&rsquo;t wait for the wind to change.
+              Hello! I'm Sam Davey
             </h1>
             <p className={styles.intro}>
               I am a dedicated, optimistic and ambitious individual who is pursuing his
@@ -45,9 +50,35 @@ export default function App() {
             </div>
           </div>
 
-          <div className={styles.frame}>
-            <div className={styles.frameInner}>
-              <img className={styles.photo} src={profile} alt="Sam Davey" />
+          <Lanyard
+            photo={profile}
+            alt="Sam Davey"
+            name="Sam Davey"
+            role="Frontend Software Engineer"
+            email={contact.email}
+          />
+        </section>
+
+        <section className={styles.companies} aria-labelledby="companies-heading">
+          <h2 id="companies-heading" className={styles.companiesTitle}>
+            Companies I&rsquo;ve worked with
+          </h2>
+          <div className={styles.logoViewport}>
+            <div className={styles.logoTrack}>
+              {[false, true].map((isDuplicate) => (
+                <ul
+                  className={styles.logoList}
+                  key={String(isDuplicate)}
+                  aria-hidden={isDuplicate || undefined}
+                >
+                  {companyPlaceholders.map((company) => (
+                    <li className={styles.logoPlaceholder} key={company}>
+                      <span className={styles.logoPlaceholderLabel}>Logo placeholder</span>
+                      <span className={styles.logoPlaceholderName}>{company}</span>
+                    </li>
+                  ))}
+                </ul>
+              ))}
             </div>
           </div>
         </section>

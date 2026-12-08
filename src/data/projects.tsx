@@ -6,13 +6,13 @@ import introTravelImage from "../assets/portfolio-images/intro-travel-app.webp";
 import weatherAppImage from "../assets/portfolio-images/weather-app.webp";
 
 export type Project = {
-  rank: string; // card corner mark: "A", "K", "Q", "J", "10"...
+  rank: string;
   title: string;
   company: string;
   year: string;
   summary: string;
   tags: string[];
-  image?: string; // e.g. "/projects/project-one.png" (file in /public/projects)
+  image?: string;
   imageAlt?: string;
   liveUrl?: string;
   codeUrl?: string;
@@ -21,7 +21,6 @@ export type Project = {
 const lorem =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.";
 
-// Replace with your real projects from daveythedeveloper.com
 export const projects: Project[] = [
   {
     rank: "A",

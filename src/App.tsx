@@ -78,7 +78,7 @@ export default function App() {
                   {companies.map((company) => (
                     <li key={company.name}>
                       <a
-                        className={styles.logoPlaceholder}
+                        className={styles.companyLogoLink}
                         href={company.href}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -87,9 +87,9 @@ export default function App() {
                         <img
                           className={styles.logoImage}
                           src={company.imageUrl}
-                          alt=""
+                          alt={company.name}
+                          style={{ backgroundColor: company.logoBackground }}
                         />
-                        <span className={styles.logoPlaceholderLabel}>Logo placeholder</span>
                       </a>
                     </li>
                   ))}

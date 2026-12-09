@@ -2,34 +2,36 @@ export type Company = {
   name: string;
   imageUrl: string;
   href: string;
+  logoBackground?: string;
 };
-
-const placeholderImageUrl = "/company-logo-placeholder.svg";
 
 export const companies: Company[] = [
   {
     name: "Landmark Information Group",
-    imageUrl: "https://www.landmark.co.uk/wp-content/themes/landmark/images/landmark-logo-white.svg",
-    href: "https://example.com",
+    imageUrl: "/company-logos/landmark-information-group.svg",
+    href: "https://www.landmark.co.uk/",
+    logoBackground: "var(--navy)",
   },
   {
     name: "WiFi SPARK",
-    imageUrl: placeholderImageUrl,
-    href: "https://example.com",
+    imageUrl: "/company-logos/wifi-spark.png",
+    href: "https://www.sparktsl.com/",
   },
   {
     name: "SureCloud",
-    imageUrl: placeholderImageUrl,
-    href: "https://example.com",
+    imageUrl: "/company-logos/surecloud.png",
+    href: "https://www.surecloud.com/",
+    logoBackground: "var(--navy)",
   },
   {
     name: "Natural History Museum",
-    imageUrl: placeholderImageUrl,
-    href: "https://example.com",
+    imageUrl: "/company-logos/natural-history-museum.svg",
+    href: "https://www.nhm.ac.uk/",
+    logoBackground: "var(--navy)",
   },
   {
     name: "RAC",
-    imageUrl: placeholderImageUrl,
-    href: "https://example.com",
+    imageUrl: "/company-logos/rac.svg",
+    href: "https://www.rac.co.uk/",
   },
 ];

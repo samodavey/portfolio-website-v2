@@ -70,7 +70,7 @@ export default function ProjectModal({
           <div className={styles.links}>
             {project.liveUrl && (
               <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                Live site &#8599;
+                Link &#8599;
               </a>
             )}
             {project.codeUrl && (

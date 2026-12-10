@@ -32,8 +32,7 @@ export const projects: Project[] = [
     summary: "I wanted to experiment with using API's on personal projects, the example above is of my Pokemon Pokedex project. Quite simply this retrieves information from the publicly available \"PokeAPI\" and displays relevant information below the search area. I aim to improve this project with neater aesthetics and additions such as playing their sounds and potentially experiment with other various API's.",
     tags: ["React", "TypeScript", "Accessibility", "PokeAPI"],
     image: pokemonPokedexImage,
-    liveUrl: "#",
-    codeUrl: "#",
+    liveUrl: "https://github.com/samodavey/pokemon-pokedex",
   },
   {
     rank: "2",
@@ -47,10 +46,10 @@ export const projects: Project[] = [
   {
     rank: "3",
     title: "SPARK Media",
-    summary: "During my time at WiFi Spark I was chosen by a project manager to spearhead the development of SPARK Media. This was essentially a web application which would be deployed to NHS Hospitals for patients to stream TV, Radio, Films and magazines from their bedside on a tablet provided to them. (Along with administrator tools to tailor the user experience).",
+    summary: "During my time at WiFi Spark I was chosen by a project manager to spearhead the development of SPARK Media. This was essentially a web application which would be deployed to NHS Hospitals for patients to stream TV, Radio, Films and magazines from their bedside on a tablet provided to them. (Along with administrator tools to tailor the user experience). Now under the name Spark Fusion, this project is still being used in hospitals across the UK and has been a great success. I am proud to have been a part of this project and to have contributed to its success.",
     tags: ["HTML", "CSS", "PHP", "JavaScript", "MySQL"],
     image: sparkMediaImage,
-    liveUrl: "#",
+    liveUrl: "https://www.sparktsl.com/spark-fusion?hsCtaTracking=74e38622-1818-4738-bbfc-18e942b5b49a%7Cf42958da-c33f-406a-8f2c-5a9f68329d36",
   },
   {
     rank: "4",
@@ -58,7 +57,7 @@ export const projects: Project[] = [
     summary: "During my time working for INTRO Travel, I took it upon myself to improve the existing application used to promote their tours and also saw this as an opportunity to improve my React skills. The basis of the application is to provide information of tours, #smallchange (A socially conscientous initiative), meet the leader and a contact section.",
     tags: ["React Native", "JavaScript", "Expo", "Mobile Application", "Accessibility"],
     image: introTravelImage,
-    liveUrl: "#",
+    liveUrl: "https://www.introtravel.com/",
   },
   {
     rank: "5",
@@ -66,6 +65,6 @@ export const projects: Project[] = [
     summary: "This is one of the first React apps I worked on to improve my skills. With assistance from the Open Weather API in this simplistic app the user is able to search up their local area (E.g. London) and the app will provide the temperature, humidity, visibility and image depicting the current conditions. I aim to return to this project or start from scratch to make an improved product.",
     tags: ["React Native", "JavaScript", "Expo", "Mobile Application", "Accessibility", "Open Weather API"],
     image: weatherAppImage,
-    liveUrl: "#",
+    liveUrl: "https://github.com/samodavey/WeatherApp",
   },
 ];

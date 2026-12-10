@@ -16,15 +16,12 @@ export type Project = {
   codeUrl?: string;
 };
 
-const lorem =
-  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.";
-
 export const projects: Project[] = [
   {
     rank: "A",
     title: "Wildfire Tracker",
-    summary: "This is an Ecommerce website that I created with React, Next.js, Sanity CMS and Stripe integration. Through this site a user is able to add items to a cart and purchase them through the Stripe checkout API. All of the items are managed through Sanity CMS, leading to a fully customizable experience.",
-    tags: ["React", "TypeScript", "Next.js", "Sanity CMS", "Stripe API"],
+    summary: "This is an experimental project I worked on for myself which utilizes Google Maps API and a publicly available API from NASA providing unique and frequently updated event data for wildfires across the world. There were some minor setbacks being that the Google Maps API handles API keys stored in ENV files poorly unless I make this a live project. However I wish to make further improvements to this project in the future such as improving load times and perhaps include more descriptive details about the wildfire when being observed.",
+    tags: ["React", "TypeScript", "Google Maps API", "NASA API"],
     image: wildfireTrackerImage,
     liveUrl: "https://ecommerce-site-zeta.vercel.app/",
     codeUrl: "https://github.com/samodavey/ecommerce-site/tree/main/ecommerce",
@@ -32,8 +29,8 @@ export const projects: Project[] = [
   {
     rank: "1",
     title: "Pokemon Pokedex",
-    summary: lorem,
-    tags: ["React", "TypeScript", "Accessibility"],
+    summary: "I wanted to experiment with using API's on personal projects, the example above is of my Pokemon Pokedex project. Quite simply this retrieves information from the publicly available \"PokeAPI\" and displays relevant information below the search area. I aim to improve this project with neater aesthetics and additions such as playing their sounds and potentially experiment with other various API's.",
+    tags: ["React", "TypeScript", "Accessibility", "PokeAPI"],
     image: pokemonPokedexImage,
     liveUrl: "#",
     codeUrl: "#",
@@ -41,7 +38,7 @@ export const projects: Project[] = [
   {
     rank: "2",
     title: "ECommerce Microsite",
-    summary: lorem,
+    summary: "This is an Ecommerce website that I created with React, Next.js, Sanity CMS and Stripe integration. Through this site a user is able to add items to a cart and purchase them through the Stripe checkout API. All of the items are managed through Sanity CMS, leading to a fully customizable experience.",
     tags: ["React", "TypeScript", "Next.js", "Sanity CMS", "Stripe API"],
     image: ecommerceSiteImage,
     liveUrl: "https://ecommerce-site-zeta.vercel.app/",
@@ -50,24 +47,24 @@ export const projects: Project[] = [
   {
     rank: "3",
     title: "SPARK Media",
-    summary: "This is an Ecommerce website that I created with React, Next.js, Sanity CMS and Stripe integration. Through this site a user is able to add items to a cart and purchase them through the Stripe checkout API. All of the items are managed through Sanity CMS, leading to a fully customizable experience.",
-    tags: ["React", "TypeScript", "Accessibility"],
+    summary: "During my time at WiFi Spark I was chosen by a project manager to spearhead the development of SPARK Media. This was essentially a web application which would be deployed to NHS Hospitals for patients to stream TV, Radio, Films and magazines from their bedside on a tablet provided to them. (Along with administrator tools to tailor the user experience).",
+    tags: ["HTML", "CSS", "PHP", "JavaScript", "MySQL"],
     image: sparkMediaImage,
     liveUrl: "#",
   },
   {
     rank: "4",
     title: "Intro Travel Application",
-    summary: lorem,
-    tags: ["React", "TypeScript", "Accessibility"],
+    summary: "During my time working for INTRO Travel, I took it upon myself to improve the existing application used to promote their tours and also saw this as an opportunity to improve my React skills. The basis of the application is to provide information of tours, #smallchange (A socially conscientous initiative), meet the leader and a contact section.",
+    tags: ["React Native", "JavaScript", "Expo", "Mobile Application", "Accessibility"],
     image: introTravelImage,
     liveUrl: "#",
   },
   {
     rank: "5",
     title: "Weather Application",
-    summary: lorem,
-    tags: ["React", "TypeScript", "Accessibility"],
+    summary: "This is one of the first React apps I worked on to improve my skills. With assistance from the Open Weather API in this simplistic app the user is able to search up their local area (E.g. London) and the app will provide the temperature, humidity, visibility and image depicting the current conditions. I aim to return to this project or start from scratch to make an improved product.",
+    tags: ["React Native", "JavaScript", "Expo", "Mobile Application", "Accessibility", "Open Weather API"],
     image: weatherAppImage,
     liveUrl: "#",
   },

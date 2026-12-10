@@ -111,7 +111,11 @@ export default function App() {
             </p>
           </header>
 
-          <div className={styles.hand}>
+          <div
+            className={styles.hand}
+            role="region"
+            aria-label="Project cards; swipe or scroll horizontally to browse"
+          >
             {projects.map((p) => (
               <ProjectCard
                 key={p.title}
@@ -120,6 +124,7 @@ export default function App() {
               />
             ))}
           </div>
+          <p className={styles.carouselHint}>Swipe or scroll to browse projects</p>
         </section>
       </main>
 

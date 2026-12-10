@@ -230,6 +230,14 @@
   perspective: 75rem;
 }
 
+.carouselHint {
+  display: none;
+  margin: 0.75rem 0 0;
+  color: var(--slate);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
 .footer {
   margin-top: auto;
   padding-top: 1.5rem;
@@ -272,12 +280,25 @@
   }
 }
 
-@media (max-width: 47.5rem) {
+@media (max-width: 64rem) {
   .hand {
     display: flex;
     height: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5rem;
+    align-items: stretch;
+    gap: 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 1.5rem 0.25rem 2rem;
+    perspective: none;
+    scroll-padding-inline: 0.25rem;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .carouselHint {
+    display: block;
+    font-size: 1.4rem;
   }
 }

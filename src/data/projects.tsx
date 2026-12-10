@@ -8,8 +8,6 @@ import weatherAppImage from "../assets/portfolio-images/weather-app.webp";
 export type Project = {
   rank: string;
   title: string;
-  company: string;
-  year: string;
   summary: string;
   tags: string[];
   image?: string;
@@ -25,19 +23,15 @@ export const projects: Project[] = [
   {
     rank: "A",
     title: "Wildfire Tracker",
-    company: "Company",
-    year: "2025",
-    summary: lorem,
-    tags: ["React", "TypeScript", "Accessibility"],
+    summary: "This is an Ecommerce website that I created with React, Next.js, Sanity CMS and Stripe integration. Through this site a user is able to add items to a cart and purchase them through the Stripe checkout API. All of the items are managed through Sanity CMS, leading to a fully customizable experience.",
+    tags: ["React", "TypeScript", "Next.js", "Sanity CMS", "Stripe API"],
     image: wildfireTrackerImage,
-    liveUrl: "#",
-    codeUrl: "#",
+    liveUrl: "https://ecommerce-site-zeta.vercel.app/",
+    codeUrl: "https://github.com/samodavey/ecommerce-site/tree/main/ecommerce",
   },
   {
-    rank: "K",
+    rank: "1",
     title: "Pokemon Pokedex",
-    company: "Company",
-    year: "2024",
     summary: lorem,
     tags: ["React", "TypeScript", "Accessibility"],
     image: pokemonPokedexImage,
@@ -45,40 +39,33 @@ export const projects: Project[] = [
     codeUrl: "#",
   },
   {
-    rank: "Q",
+    rank: "2",
     title: "ECommerce Microsite",
-    company: "Company",
-    year: "2023",
     summary: lorem,
-    tags: ["React", "TypeScript", "Accessibility"],
+    tags: ["React", "TypeScript", "Next.js", "Sanity CMS", "Stripe API"],
     image: ecommerceSiteImage,
-    liveUrl: "#",
+    liveUrl: "https://ecommerce-site-zeta.vercel.app/",
+    codeUrl: "https://github.com/samodavey/ecommerce-site/tree/main/ecommerce",
   },
   {
-    rank: "Q",
+    rank: "3",
     title: "SPARK Media",
-    company: "Company",
-    year: "2023",
-    summary: lorem,
+    summary: "This is an Ecommerce website that I created with React, Next.js, Sanity CMS and Stripe integration. Through this site a user is able to add items to a cart and purchase them through the Stripe checkout API. All of the items are managed through Sanity CMS, leading to a fully customizable experience.",
     tags: ["React", "TypeScript", "Accessibility"],
     image: sparkMediaImage,
     liveUrl: "#",
   },
   {
-    rank: "Q",
+    rank: "4",
     title: "Intro Travel Application",
-    company: "Company",
-    year: "2023",
     summary: lorem,
     tags: ["React", "TypeScript", "Accessibility"],
     image: introTravelImage,
     liveUrl: "#",
   },
   {
-    rank: "Q",
+    rank: "5",
     title: "Weather Application",
-    company: "Company",
-    year: "2023",
     summary: lorem,
     tags: ["React", "TypeScript", "Accessibility"],
     image: weatherAppImage,

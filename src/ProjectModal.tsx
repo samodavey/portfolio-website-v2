@@ -56,9 +56,6 @@ export default function ProjectModal({
         </button>
 
         <div className={styles.details}>
-          <p className={styles.meta}>
-            {project.company} &middot; {project.year}
-          </p>
           <h2 id="project-dialog-title" className={styles.title}>
             {project.title}
           </h2>

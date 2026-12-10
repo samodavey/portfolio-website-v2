@@ -9,7 +9,7 @@ export default function ProjectCard({
   project: Project;
   onSelect: (project: Project) => void;
 }) {
-  const { rank, title, company, year, image, imageAlt } = project;
+  const { rank, title, image, imageAlt } = project;
 
   return (
     <article
@@ -35,9 +35,6 @@ export default function ProjectCard({
             <span>{rank}</span>
             <CompassStar size={14} color="var(--copper)" />
           </div>
-          <p className={styles.meta}>
-            {company} &middot; {year}
-          </p>
         </header>
 
         {image ? (

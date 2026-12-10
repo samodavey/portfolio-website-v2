@@ -90,14 +90,6 @@
   line-height: 1;
 }
 
-.meta {
-  margin: 0;
-  color: var(--copper-deep);
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-align: right;
-}
-
 .shot {
   display: flex;
   align-items: center;

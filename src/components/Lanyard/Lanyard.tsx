@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import CompassStar from "../compassstar";
+import qrCode from "../../assets/qr-code.svg";
 import styles from "./Lanyard.module.css";
 
 type Props = {
@@ -66,7 +67,7 @@ export default function Lanyard({
               {/* Back */}
               <div className={`${styles.face} ${styles.back}`}>
                 <div className={styles.backInner}>
-                  <CompassStar size={54} color="var(--gold)" />
+                  <img className={styles.qrCode} src={qrCode} alt="QR code" />
                   <span className={styles.backTitle}>{backText}</span>
                   <span className={styles.email}>{email}</span>
                 </div>

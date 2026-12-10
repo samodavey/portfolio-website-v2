@@ -50,13 +50,6 @@
   padding-top: 1.25rem;
 }
 
-.meta {
-  margin: 0;
-  color: var(--copper-deep);
-  font-size: 0.875rem;
-  font-weight: 700;
-}
-
 .title {
   margin: 0;
   font-family: var(--font-display), serif;

@@ -172,6 +172,13 @@
   color: var(--ivory);
 }
 
+.qrCode {
+  width: 7rem;
+  height: 7rem;
+  object-fit: contain;
+  border-radius: 0.25rem;
+}
+
 .backTitle {
   font-family: var(--font-display), serif;
   font-size: 2rem;

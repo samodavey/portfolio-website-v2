@@ -38,7 +38,9 @@ export default function App() {
           <div className={styles.heroText}>
             <p className={styles.role}>Frontend software engineer</p>
             <h1 className={styles.headline}>
-              Hello! I'm Sam Davey
+              Hello!
+              <br />
+              I'm Sam Davey
             </h1>
             <p className={styles.intro}>
               I am a dedicated, optimistic and ambitious individual who is pursuing his

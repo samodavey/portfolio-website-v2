@@ -9,7 +9,7 @@ import type { Project } from "./data/projects";
 import styles from "./App.module.css";
 
 import profile from "./assets/profile.png";
-import CV from "./assets/CV.pdf"
+import CV from "./assets/Sam Davey - CV.pdf"
 
 import Lanyard from "./components/Lanyard/Lanyard";
 import { contact } from "./data/contact";

@@ -1,4 +1,4 @@
-import CV from "../assets/CV.pdf"
+import CV from "../assets/Sam Davey - CV.pdf"
 
 export type ContactLink = {
   label: string; // e.g. "LinkedIn"
